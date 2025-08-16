@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "199499886253",
+    "firebase_url": "https://realtime-data-e10b6-default-rtdb.firebaseio.com",
+    "project_id": "realtime-data-e10b6",
+    "storage_bucket": "realtime-data-e10b6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:199499886253:android:9a1808c200eee5e3fea024",
+        "android_client_info": {
+          "package_name": "com.aya.smartenergy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAJ74pOVeQbhBw6D_GVjpOOOLgSaaO0dJY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:199499886253:android:30f6437b4eff2f44fea024",
+        "android_client_info": {
+          "package_name": "com.ziadahmed.devices_home_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAJ74pOVeQbhBw6D_GVjpOOOLgSaaO0dJY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
